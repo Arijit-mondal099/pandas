@@ -1,0 +1,8 @@
+# Core environment for running Jupyter notebooks
+ipykernel
+
+# Fundamental package for scientific computing and array operations
+numpy
+
+# Data manipulation and analysis library
+pandas
